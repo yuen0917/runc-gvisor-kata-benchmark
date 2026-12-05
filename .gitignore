@@ -1,0 +1,33 @@
+# Large installation archives
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+*.iso
+
+# Virtual machine files
+*.vmdk
+*.vmx
+*.vmem
+*.vmss
+*.vmsn
+*.ova
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Video recordings
+*.mp4
+*.mkv
+*.avi
+
+# Credentials and sensitive files
+.env
+*.pem
+*.key
+id_ed25519
+id_rsa

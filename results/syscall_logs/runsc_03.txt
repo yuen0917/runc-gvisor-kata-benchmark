@@ -1,0 +1,7 @@
+syscall,ns_per_call
+getpid,6313.655
+getuid,6383.152
+read,6757.770
+write,6573.021
+
+STDERR:

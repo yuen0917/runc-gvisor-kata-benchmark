@@ -1,0 +1,81 @@
+
+===== runc Filesystem =====
+7.0.0-38-generic
+Filesystem     Type    1K-blocks     Used Available Use% Mounted on
+overlay        overlay  30784420 18037180  11158148  62% /
+overlayfs
+overlay / overlay rw,relatime,lowerdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/571/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/113/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/112/fs:/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/6/fs,upperdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/572/fs,workdir=/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/snapshots/572/work,nouserxattr 0 0
+proc /proc proc rw,nosuid,nodev,noexec,relatime 0 0
+tmpfs /dev tmpfs rw,nosuid,size=65536k,mode=755,inode64 0 0
+devpts /dev/pts devpts rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=666 0 0
+sysfs /sys sysfs ro,nosuid,nodev,noexec,relatime 0 0
+cgroup /sys/fs/cgroup cgroup2 ro,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot 0 0
+mqueue /dev/mqueue mqueue rw,nosuid,nodev,noexec,relatime 0 0
+shm /dev/shm tmpfs rw,nosuid,nodev,noexec,relatime,size=65536k,inode64 0 0
+/dev/sda2 /etc/hostname ext4 rw,relatime 0 0
+/dev/sda2 /etc/hosts ext4 rw,relatime 0 0
+/dev/sda2 /etc/resolv.conf ext4 rw,relatime 0 0
+proc /proc/bus proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/fs proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/irq proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/sys proc ro,nosuid,nodev,noexec,relatime 0 0
+proc /proc/sysrq-trigger proc ro,nosuid,nodev,noexec,relatime 0 0
+tmpfs /proc/acpi tmpfs ro,relatime,size=4k,nr_inodes=1,inode64 0 0
+tmpfs /proc/asound tmpfs ro,relatime,size=4k,nr_inodes=1,inode64 0 0
+tmpfs /proc/interrupts tmpfs rw,nosuid,size=65536k,mode=755,inode64 0 0
+tmpfs /proc/kcore tmpfs rw,nosuid,size=65536k,mode=755,inode64 0 0
+tmpfs /proc/keys tmpfs rw,nosuid,size=65536k,mode=755,inode64 0 0
+tmpfs /proc/latency_stats tmpfs rw,nosuid,size=65536k,mode=755,inode64 0 0
+tmpfs /proc/scsi tmpfs ro,relatime,size=4k,nr_inodes=1,inode64 0 0
+tmpfs /proc/timer_list tmpfs rw,nosuid,size=65536k,mode=755,inode64 0 0
+tmpfs /sys/firmware tmpfs ro,relatime,size=4k,nr_inodes=1,inode64 0 0
+
+===== runsc Filesystem =====
+4.19.0-gvisor
+Filesystem     Type           1K-blocks  Used        Available Use% Mounted on
+none           overlay 9007199254740988     0 9007199254740988   0% /
+overlayfs
+none / overlay rw 0 0
+none /dev dev rw,nosuid,mode=0755 0 0
+none /sys sysfs ro,nosuid,noexec,dentry_cache_limit=1000 0 0
+none /proc proc rw,nosuid,noexec,dentry_cache_limit=1000 0 0
+none /dev/pts devpts rw,nosuid,noexec 0 0
+none /dev/shm tmpfs rw,nosuid,noexec,size=65536k,mode=1777 0 0
+none /etc/hosts 9p rw,trans=fd,rfdno=7,wfdno=7,aname=/,dfltuid=4294967294,dfltgid=4294967294,dcache=1000,cache=remote_revalidating,disable_fifo_open,directfs 0 0
+none /etc/hostname 9p rw,trans=fd,rfdno=6,wfdno=6,aname=/,dfltuid=4294967294,dfltgid=4294967294,dcache=1000,cache=remote_revalidating,disable_fifo_open,directfs 0 0
+none /sys/fs/cgroup tmpfs ro,nosuid,noexec 0 0
+none /sys/fs/cgroup/cpu cgroup rw,cpu 0 0
+none /sys/fs/cgroup/cpuacct cgroup rw,cpuacct 0 0
+none /sys/fs/cgroup/cpuset cgroup rw,cpuset 0 0
+none /sys/fs/cgroup/devices cgroup rw,devices 0 0
+none /sys/fs/cgroup/job cgroup rw,job 0 0
+none /sys/fs/cgroup/memory cgroup rw,memory 0 0
+none /sys/fs/cgroup/pids cgroup rw,pids 0 0
+none /etc/resolv.conf 9p rw,trans=fd,rfdno=8,wfdno=8,aname=/,dfltuid=4294967294,dfltgid=4294967294,dcache=1000,cache=remote_revalidating,disable_fifo_open,directfs 0 0
+none /tmp tmpfs rw,mode=01777 0 0
+
+===== kata Filesystem =====
+6.18.62
+Filesystem     Type     1K-blocks     Used Available Use% Mounted on
+none           virtiofs  30784420 18037244  11158084  62% /
+fuseblk
+none / virtiofs rw,nodev,relatime 0 0
+proc /proc proc rw,nosuid,nodev,noexec,relatime 0 0
+tmpfs /dev tmpfs rw,nosuid,size=65536k,mode=755 0 0
+devpts /dev/pts devpts rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=666 0 0
+sysfs /sys sysfs ro,nosuid,nodev,noexec,relatime 0 0
+cgroup2 /sys/fs/cgroup cgroup2 ro,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting 0 0
+mqueue /dev/mqueue mqueue rw,nosuid,nodev,noexec,relatime 0 0
+shm /dev/shm tmpfs rw,relatime 0 0
+kataShared /etc/hostname virtiofs rw,nodev,relatime 0 0
+kataShared /etc/hosts virtiofs rw,nodev,relatime 0 0
+kataShared /etc/resolv.conf virtiofs rw,nodev,relatime 0 0
+tmpfs /proc/acpi tmpfs ro,relatime,size=4k,nr_inodes=1 0 0
+tmpfs /proc/interrupts tmpfs rw,nosuid,size=65536k,mode=755 0 0
+tmpfs /proc/keys tmpfs rw,nosuid,size=65536k,mode=755 0 0
+tmpfs /proc/timer_list tmpfs rw,nosuid,size=65536k,mode=755 0 0
+tmpfs /sys/firmware tmpfs ro,relatime,size=4k,nr_inodes=1 0 0
+proc /proc/bus proc ro,relatime 0 0
+proc /proc/fs proc ro,relatime 0 0
+proc /proc/irq proc ro,relatime 0 0
+proc /proc/sys proc ro,relatime 0 0

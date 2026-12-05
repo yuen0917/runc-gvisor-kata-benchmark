@@ -1,0 +1,13 @@
+runtime,trial,mode,bandwidth_mib_s,iops
+runsc,1,randwrite,422.442,108145.215
+runsc,1,write,5565.217,5565.217
+runc,1,randread,2666.667,682666.667
+kata,1,read,526.749,526.749
+kata,1,write,691.892,691.892
+runsc,1,randread,2723.404,697191.489
+kata,1,randwrite,81.946,20978.233
+runc,1,randwrite,895.105,229146.853
+runsc,1,read,8000.0,8000.0
+runc,1,read,21333.333,21333.333
+runc,1,write,8533.333,8533.333
+kata,1,randread,118.849,30425.255

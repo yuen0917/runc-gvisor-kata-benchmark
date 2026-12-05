@@ -1,0 +1,12 @@
+FROM runtime-bench:1
+
+WORKDIR /bench
+
+# Build context is the project root (see README), so .dockerignore applies.
+COPY docker/syscall.c /bench/syscall.c
+
+RUN gcc -O2 -Wall -Wextra \
+    /bench/syscall.c \
+    -o /bench/syscall_bench
+
+CMD ["/bench/syscall_bench"]

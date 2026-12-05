@@ -1,0 +1,39 @@
+
+===== runc CPU Configuration =====
+CPU count:
+4
+CPU quota:
+100000 100000
+CPU statistics:
+usage_usec 35322
+user_usec 18196
+system_usec 17125
+nice_usec 0
+core_sched.force_idle_usec 0
+nr_periods 1
+nr_throttled 0
+throttled_usec 0
+nr_bursts 0
+burst_usec 0
+
+===== runsc CPU Configuration =====
+CPU count:
+2
+CPU quota:
+CPU statistics:
+
+===== kata CPU Configuration =====
+CPU count:
+2
+CPU quota:
+100000 100000
+CPU statistics:
+usage_usec 13099
+user_usec 3305
+system_usec 9793
+nice_usec 0
+nr_periods 2
+nr_throttled 0
+throttled_usec 0
+nr_bursts 0
+burst_usec 0

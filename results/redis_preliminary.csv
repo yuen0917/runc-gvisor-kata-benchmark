@@ -1,0 +1,7 @@
+runtime,trial,operation,requests_per_second,avg_latency_ms,p95_latency_ms
+runsc,1,SET,20032.05,1.788,1.079
+runsc,1,GET,19685.04,1.787,1.095
+runc,1,SET,53078.56,0.66,0.359
+runc,1,GET,54436.58,0.661,0.359
+kata,1,SET,183823.52,0.186,0.119
+kata,1,GET,173010.38,0.216,0.127

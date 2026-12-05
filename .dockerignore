@@ -1,0 +1,14 @@
+.git/
+*.tar
+*.tar.gz
+*.tar.zst
+*.zip
+*.iso
+*.mp4
+results/
+figures/
+__pycache__/
+.venv/
+.env
+*.pem
+*.key

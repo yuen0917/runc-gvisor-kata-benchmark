@@ -1,0 +1,5 @@
+default_vcpus = 1
+default_maxvcpus = 0
+default_memory = 2048
+shared_fs = "virtio-fs"
+virtio_fs_cache = "auto"
