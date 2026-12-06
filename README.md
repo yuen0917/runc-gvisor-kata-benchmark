@@ -40,7 +40,7 @@ No runtime wins everywhere:
 - **gVisor** stays close to runc on pure computation. It pays 16–21× on system calls and reaches about 37% of runc's Redis throughput.
 - **runc** and gVisor start in about the same time. runc leads on sequential I/O.
 
-Read these numbers together with the [Limitations](#limitations) below. The slides in `slides/` discuss the interpretation.
+Read these numbers together with the [Limitations](#limitations) below. The presentation slides are not part of this repository.
 
 ## Repository layout
 
@@ -64,9 +64,7 @@ runtime_project/
 │       └── benchmark_fio_fixedsize.py   # superseded fio variant, see "Other files in results/"
 ├── plots/                    # plot_<benchmark>.py, one per benchmark
 ├── results/                  # formal CSVs, raw logs, preliminary runs, environment records
-├── figures/                  # PNG figures produced by plots/
-└── slides/
-    └── VM_final_project.pptx # final presentation (Traditional Chinese, with speaker notes)
+└── figures/                  # PNG figures produced by plots/
 ```
 
 ## Experimental environment

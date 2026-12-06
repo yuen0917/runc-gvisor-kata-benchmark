@@ -25,6 +25,9 @@ venv/
 *.mkv
 *.avi
 
+# Presentation decks and their build tools are kept outside version control
+slides/
+
 # Credentials and sensitive files
 .env
 *.pem
