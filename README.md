@@ -104,7 +104,7 @@ The tags must match exactly, because the benchmarks start containers with `--pul
 
 ### 3. Run the benchmarks
 
-The scripts can be launched from any directory. They always read and write `results/` and `figures/` under the project root.
+The scripts can be launched from any directory. They always write to `results/` under the project root.
 
 ```bash
 python3 benchmarks/benchmark_startup.py              # always 10 trials
@@ -130,7 +130,7 @@ python3 plots/plot_redis.py
 python3 plots/plot_memory.py
 ```
 
-Each plot script reads a formal CSV and asserts that all 10 trials are present for every runtime. It writes 300-dpi PNGs to `figures/`. With a different matplotlib version or font setup, regenerated images may not be pixel-identical to the committed ones.
+The plot scripts can also be launched from any directory. Each one reads a formal CSV from `results/` and asserts that all 10 trials are present for every runtime. It writes 300-dpi PNGs to `figures/`. With a different matplotlib version or font setup, regenerated images may not be pixel-identical to the committed ones.
 
 ## Benchmarks
 
