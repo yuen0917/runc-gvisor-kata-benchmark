@@ -2,6 +2,8 @@
 
 Final project (Group 6) for the course *Virtualization Technology and Its Applications*.
 
+![Architecture of the three runtimes: where each one handles an application's system calls (runc in the host kernel, gVisor in the user-space Sentry, Kata in a guest kernel inside a VM)](docs/architecture.png)
+
 We compare three OCI container runtimes that put different isolation layers between an application and the host kernel:
 
 | Runtime | Docker name | Isolation design |
@@ -64,7 +66,9 @@ runtime_project/
 │       └── benchmark_fio_fixedsize.py   # superseded fio variant, see "Other files in results/"
 ├── plots/                    # plot_<benchmark>.py, one per benchmark
 ├── results/                  # formal CSVs, raw logs, preliminary runs, environment records
-└── figures/                  # PNG figures produced by plots/
+├── figures/                  # PNG figures produced by plots/
+└── docs/
+    └── architecture.png      # the architecture diagram at the top of this README
 ```
 
 ## Experimental environment
